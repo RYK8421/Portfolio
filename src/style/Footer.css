@@ -3,7 +3,7 @@
   background: var(--background-darker);
   padding: 2rem 0 2rem;
   overflow: hidden;
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  border-top: 1px solid var(--overlay-10);
 }
 
 .footer-container {
@@ -123,8 +123,8 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: rgba(255, 255, 255, 0.05);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: var(--overlay-05);
+  border: 1px solid var(--overlay-10);
   border-radius: 50%;
   text-decoration: none;
   font-size: 1.1rem;
@@ -138,7 +138,7 @@
   border-color: transparent;
   transform: translateY(-3px);
   box-shadow: 0 10px 20px rgba(0, 255, 136, 0.2);
-  color: var(--background-dark);
+  color: var(--on-accent);
 }
 
 .footer-bottom {
@@ -149,7 +149,7 @@
   height: 1px;
   background: linear-gradient(90deg, 
     transparent, 
-    rgba(255, 255, 255, 0.2), 
+    var(--overlay-20), 
     transparent
   );
   margin-bottom: 2rem;
@@ -193,7 +193,7 @@
   background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
   border: none;
   border-radius: 50%;
-  color: var(--background-dark);
+  color: var(--on-accent);
   font-size: 1.2rem;
   cursor: pointer;
   transition: all 0.3s ease;

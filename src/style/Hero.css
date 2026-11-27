@@ -65,7 +65,7 @@
 
 .btn-primary {
   background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
-  color: var(--background-dark);
+  color: var(--on-accent);
 }
 
 .btn-primary:hover {

@@ -1,7 +1,11 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import emailjs from '@emailjs/browser';
-import { MdEmail, MdPhone, MdLocationOn } from 'react-icons/md';
+import { MdEmail, MdPhone, MdLocationOn, MdFileDownload } from 'react-icons/md';
+import { downloadCVAsPDF } from '../utils/cvGenerator';
+
+// Set to true to show the "Download CV" button again
+const SHOW_CV_BUTTON = true;
 import '../style/Contact.css';
 
 const Contact = () => {
@@ -152,6 +156,19 @@ const Contact = () => {
                             </motion.div>
                         ))}
                     </div>
+
+                    {SHOW_CV_BUTTON && (
+                        <motion.button
+                            type="button"
+                            className="cv-download-btn"
+                            onClick={downloadCVAsPDF}
+                            whileHover={{ scale: 1.05 }}
+                            whileTap={{ scale: 0.95 }}
+                        >
+                            <MdFileDownload />
+                            Download CV
+                        </motion.button>
+                    )}
 
                     {/* <div className="social-links">
                         <h4>Follow Me</h4>

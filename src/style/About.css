@@ -2,8 +2,8 @@
 .about-section {
   position: relative;
   overflow: hidden;
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  border-top: 1px solid var(--overlay-10);
+  border-bottom: 1px solid var(--overlay-10);
 }
 
 .about-container {
@@ -87,7 +87,7 @@
     var(--primary-color),
     var(--secondary-color)
   );
-  color: var(--bg-dark);
+  color: var(--on-accent);
 }
 
 .btn-primary:hover {
@@ -103,7 +103,7 @@
 
 .btn-secondary:hover {
   background: var(--primary-color);
-  color: var(--bg-dark);
+  color: var(--on-accent);
   box-shadow: 0 10px 30px rgba(0, 255, 136, 0.2);
 }
 
@@ -111,7 +111,7 @@
   background: var(--card-bg);
   padding: 2rem;
   border-radius: 15px;
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  border: 1px solid var(--overlay-10);
   text-align: center;
   transition: all 0.3s ease;
 }
@@ -159,7 +159,7 @@
 .floating-card {
   position: absolute;
   background: var(--card-bg);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  border: 1px solid var(--overlay-10);
   border-radius: 12px;
   padding: 1rem;
   backdrop-filter: blur(10px);
@@ -208,7 +208,7 @@
 .card-icon {
   font-size: 1.5rem;
   color: var(--primary-color);
-  filter: drop-shadow(0 0 8px rgba(0, 255, 136, 0.6));
+  filter: var(--icon-glow);
 }
 
 .main-visual {
@@ -224,17 +224,17 @@
   background: var(--card-bg);
   border-radius: 12px;
   overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  border: 1px solid var(--overlay-10);
   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
 }
 
 .window-header {
-  background: rgba(255, 255, 255, 0.05);
+  background: var(--overlay-05);
   padding: 1rem;
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid var(--overlay-10);
 }
 
 .window-dots {
@@ -266,7 +266,7 @@
 
 .code-content {
   padding: 1.5rem;
-  background: rgba(0, 0, 0, 0.3);
+  background: var(--code-bg);
   overflow-x: auto;
   scrollbar-width: none; /* Firefox */
   -ms-overflow-style: none; /* IE and Edge */

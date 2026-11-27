@@ -12,6 +12,50 @@
   --text-light: #ffffff;
   --text-gray: #b0b0b0;
   --card-bg: #1a1a1a;
+  --overlay-05: rgba(255, 255, 255, 0.05);
+  --overlay-08: rgba(255, 255, 255, 0.08);
+  --overlay-10: rgba(255, 255, 255, 0.1);
+  --overlay-20: rgba(255, 255, 255, 0.2);
+  --header-bg: rgba(5, 5, 5, 0.95);
+  --code-bg: rgba(0, 0, 0, 0.3);
+  --on-accent: #0a0a0a;
+  --icon-glow: drop-shadow(0 0 8px rgba(0, 255, 136, 0.5));
+  --accent-soft: rgba(0, 255, 136, 0.1);
+  --accent-border: rgba(0, 255, 136, 0.3);
+  --project-icon-color: #ffffff;
+  color-scheme: dark;
+}
+
+/* Light theme */
+:root[data-theme='light'] {
+  --primary-color: #00a35c;
+  --secondary-color: #0088cc;
+  --background-dark: #f7f8fa;
+  --background-darker: #ffffff;
+  --text-light: #111418;
+  --text-gray: #4a5059;
+  --card-bg: #ffffff;
+  --overlay-05: rgba(0, 0, 0, 0.03);
+  --overlay-08: rgba(0, 0, 0, 0.05);
+  --overlay-10: rgba(0, 0, 0, 0.1);
+  --overlay-20: rgba(0, 0, 0, 0.15);
+  --header-bg: rgba(255, 255, 255, 0.95);
+  --code-bg: rgba(0, 0, 0, 0.04);
+  --on-accent: #ffffff;
+  --icon-glow: none;
+  --accent-soft: rgba(0, 163, 92, 0.12);
+  --accent-border: rgba(0, 163, 92, 0.35);
+  --project-icon-color: var(--primary-color);
+  color-scheme: light;
+}
+
+/* Smooth colour fade when switching theme */
+.theme-transition,
+.theme-transition *,
+.theme-transition *::before,
+.theme-transition *::after {
+  transition: background-color 0.4s ease, color 0.4s ease,
+    border-color 0.4s ease, box-shadow 0.4s ease, fill 0.4s ease !important;
 }
 
 body {
@@ -19,6 +63,7 @@ body {
   background-color: var(--background-dark);
   color: var(--text-light);
   overflow-x: hidden;
+  transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 .App {

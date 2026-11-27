@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
 import '../style/Header.css';
+import ThemeToggle from './ThemeToggle';
 
 const Header = () => {
     const [isScrolled, setIsScrolled] = useState(false);
@@ -37,14 +38,17 @@ const Header = () => {
                 
                 </nav>
 
-                <button
-                    className="mobile-menu-btn"
-                    onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-                >
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </button>
+                <div className="header-actions">
+                    <ThemeToggle />
+                    <button
+                        className="mobile-menu-btn"
+                        onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
+                    >
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
             </div>
         </header>
     );
