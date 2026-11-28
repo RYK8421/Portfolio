@@ -10,12 +10,34 @@ export const generateATSFriendlyCV = () => {
       phone: "+91 8139008554",
       location: "Kozhikode, Kerala (Willing to relocate to Mumbai)",
       linkedin: "linkedin.com/in/ridu-krishna-c-511079185",
-      github: "github.com/ridukrishna",
-      portfolio: ""
+      github: "github.com/RYK8421",
+      portfolio: "ryk8421.github.io/Portfolio"
     },
-    summary: "React Native Developer with 2+ years of professional experience building and shipping cross-platform mobile applications for Android and iOS using React Native, Expo, and TypeScript. Built and maintained a production HR app used by 100+ employees daily, featuring real-time chat, push notifications, media sharing, and 50+ REST API integrations. Skilled in state management (Redux, Context API), performance optimization, debugging, and app releases through EAS Build. Takes full ownership of features from development through testing and deployment. Keen to build consumer-facing, high-performance entertainment and video-streaming products.",
+    summary: "React Native Developer with 2+ years of professional experience building and shipping cross-platform mobile applications for Android and iOS using React Native, Expo, and TypeScript. Currently building RootHR, a production HR app on the App Store and Google Play. Previously built an HR app used by 100+ employees daily, with real-time chat, push notifications, and 50+ REST API integrations. Skilled in state management (Redux, Context API), performance optimization, debugging, and app releases through EAS Build. Takes full ownership of features from development through testing and deployment. Keen to build consumer-facing, high-performance entertainment and video-streaming products.",
 
     experience: [
+      {
+        title: "React Native Developer",
+        company: "RootHR",
+        period: "Aug 2026 - Present",
+        products: [
+          {
+            name: "RootHR Mobile: employee and manager app for iOS & Android",
+            stack: "React Native, Expo SDK 58, TypeScript, Reanimated 4, Gesture Handler, TanStack Query, Expo Router, EAS Build",
+            bullets: [
+              "Work on the UI, navigation, and new device support for the RootHR people platform's app, used daily to clock in, check shifts, book leave, track tasks, claim expenses, download payslips, and sign documents.",
+              "Built a Liquid Glass tab bar on iOS using Apple's native tab bar to get the real iOS 26 glass effect, with pre-rendered icons and profile photo for correct colours.",
+              "Built a custom floating pill tab bar on Android with Reanimated, where the highlight follows the user's finger on press-and-slide, plus swipe navigation between tabs on any screen.",
+              "Upgraded the app from Expo SDK 54 to 58 to support the folding iPhone Duo, switching between one-column and two-pane layouts as the device folds and unfolds.",
+              "Worked on smart attendance with GPS geofence and QR code clock-in, multiple clock-ins a day, and correction requests.",
+              "Worked on task spaces, goals, timelines, live timers, autosaving forms, and on-screen document signing; expense claims with receipt photos and mileage, payslips, TOIL, and benefits.",
+              "Worked on manager tools for approving leave, shifts, expenses, and attendance, and for running hiring and performance reviews.",
+              "Kept the app reliable and secure with MFA, Apple and Google sign-in, secure token storage, an offline popup that stays above other screens, and no unexpected logouts.",
+              "Ship iOS and Android releases to the App Store and Google Play through EAS Build."
+            ]
+          }
+        ]
+      },
       {
         title: "React Native Developer",
         company: "Impetors",
@@ -27,24 +49,22 @@ export const generateATSFriendlyCV = () => {
             stack: "React Native, Expo, TypeScript, Firebase, REST APIs",
             note: "Distributed internally to 100+ employees",
             bullets: [
-              "Built the HR Connect mobile app from the ground up as one of its core developers, and owned features end to end from implementation through testing and release.",
-              "Shipped Android and iOS builds using EAS Build, and managed versioning and release updates.",
-              "Developed a real-time chat system with one-on-one and group messaging, typing indicators, read receipts, and online presence tracking.",
-              "Built social engagement features: posts, photo uploads, mentions, emoji reactions, threaded comments, live polls, and automated birthday notifications.",
+              "Built the app from the ground up as a core developer, owning features from implementation to release, and shipped Android and iOS builds with EAS Build.",
+              "Developed real-time chat with one-on-one and group messaging, typing indicators, read receipts, and online presence.",
+              "Built social features: posts, photo uploads, mentions, reactions, threaded comments, live polls, and birthday notifications.",
               "Integrated push notifications via REST APIs and Firebase, which drove a measurable increase in daily engagement.",
               "Integrated 50+ REST API endpoints with JWT authentication, centralized error handling, loading states, and data validation.",
-              "Built a reusable component library of 15+ custom React Native components, which significantly sped up new feature development.",
-              "Improved app performance by optimizing list rendering, reducing unnecessary re-renders with memoization, and lazy-loading screens and images.",
+              "Built a library of 15+ reusable React Native components that sped up new feature development.",
+              "Improved performance by optimizing list rendering, memoizing to cut re-renders, and lazy-loading screens and images.",
               "Implemented app-wide state management with Context API and Redux, and handled data persistence with Async Storage.",
-              "Debugged and resolved production issues on both platforms using Android Studio, Xcode, and React Native debugging tools.",
-              "Participated in code reviews, sprint planning, and technical discussions within an Agile team."
+              "Debugged and resolved production issues on both platforms using Android Studio, Xcode, and React Native debugging tools."
             ]
           },
           {
             name: "Blaze HR Desktop: internal chat application",
             stack: "Electron, JavaScript, Firebase, Vite, REST APIs",
             bullets: [
-              "Developed a cross-platform desktop chat app for internal communication, and packaged and distributed it for Windows, macOS, and Linux.",
+              "Developed and packaged a cross-platform chat app for internal communication on Windows, macOS, and Linux.",
               "Built QR code login with Google OAuth, linking desktop sessions to the mobile app.",
               "Designed a hybrid storage architecture with auto-sync to the backend database, reducing Firebase usage costs."
             ]
@@ -54,9 +74,9 @@ export const generateATSFriendlyCV = () => {
     ],
 
     skills: [
-      { label: "Mobile", items: ["React Native", "Expo SDK", "EAS Build", "React Navigation", "Async Storage", "Push Notifications (FCM / Expo Notifications)", "Android Studio", "Xcode"] },
+      { label: "Mobile", items: ["React Native", "Expo SDK", "EAS Build", "Reanimated", "Gesture Handler", "Expo Router", "React Navigation", "Geolocation", "Async Storage", "Push Notifications (FCM)", "Android Studio", "Xcode"] },
       { label: "Languages", items: ["JavaScript (ES6+)", "TypeScript"] },
-      { label: "React", items: ["Hooks", "Component Lifecycle", "Context API", "Redux", "Reusable Component Architecture"] },
+      { label: "React", items: ["Hooks", "Component Lifecycle", "Context API", "Redux", "React Query", "Reusable Component Architecture"] },
       { label: "APIs & Backend", items: ["REST APIs", "JWT Authentication", "Firebase", "Firestore", "Node.js (basic)", "Django (basic)"] },
       { label: "Performance & Quality", items: ["FlatList optimization", "Memoization", "Lazy Loading", "Debugging", "Unit Testing (Jest)", "Code Review"] },
       { label: "Tools", items: ["Git", "GitHub", "GitLab", "Postman", "Jira", "VS Code", "npm/yarn"] },
@@ -184,8 +204,8 @@ export const downloadCVAsPDF = () => {
   };
 
   const sectionHeader = (title) => {
-    checkPageBreak(16);
-    yPos += 2;
+    checkPageBreak(11);
+    yPos += 1.5;
     setFont(11.5, 'bold', accent);
     doc.text(title, margin, yPos);
     yPos += 1.8;
@@ -198,11 +218,11 @@ export const downloadCVAsPDF = () => {
   const bullet = (text) => {
     setFont(9);
     const lines = doc.splitTextToSize(text, contentWidth - 6);
-    checkPageBreak(lines.length * 3.8);
+    checkPageBreak(lines.length * 3.7);
     lines.forEach((line, i) => {
       if (i === 0) doc.text('•', margin + 1.5, yPos);
       doc.text(line, margin + 5, yPos);
-      yPos += 3.8;
+      yPos += 3.7;
     });
   };
 
@@ -245,7 +265,7 @@ export const downloadCVAsPDF = () => {
       writeWrapped(p.note ? `${p.stack} | ${p.note}` : p.stack, margin, contentWidth, 4.2);
       yPos += 0.8;
       p.bullets.forEach(bullet);
-      yPos += 1.5;
+      yPos += 1;
     });
   });
 
@@ -274,7 +294,7 @@ export const downloadCVAsPDF = () => {
     doc.text(`  (${p.technologies.join(', ')})`, margin + nameWidth, yPos);
     yPos += 5;
     p.highlights.forEach(bullet);
-    yPos += 2;
+    yPos += 1.5;
   });
 
   // Education
@@ -296,7 +316,14 @@ export const downloadCVAsPDF = () => {
   setFont(9);
   doc.text(cv.languages.join(', '), margin, yPos);
 
-  doc.save('Ridu_Krishna_CV.pdf');
+  // Open the CV in a new tab; fall back to a download if pop-ups are blocked
+  doc.setProperties({ title: 'Ridu Krishna CV' });
+  const url = URL.createObjectURL(doc.output('blob'));
+  const tab = window.open(url, '_blank');
+  if (!tab) {
+    doc.save('Ridu_Krishna_CV.pdf');
+  }
+  setTimeout(() => URL.revokeObjectURL(url), 60000);
 };
 
 // Alternative: Download as HTML (still ATS-friendly)

@@ -45,13 +45,13 @@ const Hero = () => {
                     </motion.h1>
 
                     <motion.h2 variants={textVariants} className="hero-subtitle">
-                        Frontend Developer (React Native, React.js & Electron)
+                        React Native Developer | Mobile (Android & iOS)
                     </motion.h2>
 
                     <motion.p variants={textVariants} className="hero-description">
-                        Building seamless cross-platform applications - mobile apps with React Native, 
-                        web apps with React.js, and desktop apps with Electron. 2+ years of experience 
-                        creating efficient, user-friendly solutions across all platforms.
+                        I build and ship cross-platform mobile apps for Android and iOS with React Native,
+                        Expo, and TypeScript. 2+ years of experience, currently building RootHR, a
+                        production HR app on the App Store and Google Play.
                     </motion.p>
 
                     {/* <motion.div variants={textVariants} className="hero-buttons">

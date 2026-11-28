@@ -5,7 +5,7 @@ import { MdEmail, MdPhone, MdLocationOn, MdFileDownload } from 'react-icons/md';
 import { downloadCVAsPDF } from '../utils/cvGenerator';
 
 // Set to true to show the "Download CV" button again
-const SHOW_CV_BUTTON = true;
+const SHOW_CV_BUTTON = false;
 import '../style/Contact.css';
 
 const Contact = () => {

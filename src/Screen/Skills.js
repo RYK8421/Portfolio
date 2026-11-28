@@ -6,7 +6,7 @@ import {
 } from 'react-icons/fa';
 import { 
     SiTypescript, SiJavascript, SiElectron, SiExpo,
-    SiHtml5, SiCss3, SiFirebase
+    SiHtml5, SiCss3, SiFirebase, SiRedux
 } from 'react-icons/si';
 import { MdLocationOn, MdSearch, MdSync, MdSettings, MdRocket } from 'react-icons/md';
 import '../style/Skills.css';
@@ -92,6 +92,13 @@ const Skills = () => {
             category: 'State Management'
         },
         {
+            name: 'Redux',
+            level: 85,
+            color: '#764abc',
+            icon: <SiRedux />,
+            category: 'State Management'
+        },
+        {
             name: 'React Query',
             level: 85,
             color: '#ff4154',
@@ -143,15 +150,20 @@ const Skills = () => {
     ];
 
     const categories = [
-        { name: 'All', icon: '⭐', count: 18 },
-        { name: 'Mobile', icon: '📱', count: 3 },
-        { name: 'Frontend', icon: '💻', count: 4 },
-        { name: 'Desktop', icon: '🖥️', count: 1 },
-        { name: 'Backend', icon: '🔧', count: 3 },
-        { name: 'State Management', icon: '🔄', count: 2 },
-        { name: 'Real-Time', icon: '⚡', count: 2 },
-        { name: 'Tools', icon: '🛠️', count: 3 }
-    ];
+        { name: 'All', icon: '⭐' },
+        { name: 'Mobile', icon: '📱' },
+        { name: 'Frontend', icon: '💻' },
+        { name: 'Desktop', icon: '🖥️' },
+        { name: 'Backend', icon: '🔧' },
+        { name: 'State Management', icon: '🔄' },
+        { name: 'Real-Time', icon: '⚡' },
+        { name: 'Tools', icon: '🛠️' }
+    ].map(category => ({
+        ...category,
+        count: category.name === 'All'
+            ? skills.length
+            : skills.filter(skill => skill.category === category.name).length
+    }));
 
     // Filter skills based on selected category
     const filteredSkills = selectedCategory === 'All' 

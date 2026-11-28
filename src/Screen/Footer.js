@@ -71,7 +71,7 @@ const Footer = () => {
                 >
                     <div className="bottom-content">
                         <p className="copyright">
-                            © 2024 Ridu Krishna C. Frontend Developer specializing in React.js & React Native.
+                            © {new Date().getFullYear()} Ridu Krishna C. React Native Developer | Mobile (Android & iOS).
                         </p>
 
                         <div className="footer-extra">

@@ -27,8 +27,8 @@ function About() {
 
     const stats = [
         { number: '2+', label: 'Years Experience' },
-        { number: '6+', label: 'Projects Completed' },
-        { number: '500+', label: 'Active Users' },
+        { number: '3', label: 'Production Apps' },
+        { number: '100+', label: 'Daily Users' },
         { number: '50+', label: 'API Endpoints' }
     ];
 
@@ -58,7 +58,7 @@ function About() {
                             whileInView={{ opacity: 1, x: 0 }}
                             transition={{ duration: 0.2, delay: 0.2 }}
                         >
-                            Frontend Developer & Cross-Platform Specialist
+                            React Native Developer | Mobile (Android & iOS)
                         </motion.h3>
 
                         <motion.p
@@ -67,10 +67,11 @@ function About() {
                             whileInView={{ opacity: 1, x: 0 }}
                             transition={{ duration: 0.2, delay: 0.1 }}
                         >
-                            Hello! I'm <span className="highlight">Ridu Krishna</span>, a passionate Frontend Developer
-                            with 2+ years of professional experience specializing in React.js, React Native Expo, and Electron.
-                            I excel at building cross-platform applications - from mobile apps to desktop solutions - with 
-                            seamless user experiences, implementing efficient state management, and integrating robust RESTful APIs.
+                            Hello! I'm <span className="highlight">Ridu Krishna</span>, a React Native Developer with 2+ years
+                            of professional experience building and shipping cross-platform mobile apps for Android and iOS
+                            using React Native, Expo, and TypeScript. I work across state management (Redux, Context API,
+                            React Query), performance optimization, debugging, and app releases through EAS Build, and I take
+                            features from development through testing and deployment.
                         </motion.p>
 
                         <motion.p
@@ -79,12 +80,11 @@ function About() {
                             whileInView={{ opacity: 1, x: 0 }}
                             transition={{ duration: 0.2, delay: 0.1 }}
                         >
-                            Currently developing enterprise applications including RootHR (production app on iOS/Android stores), 
-                            Blazr HR mobile app serving 500+ employees, and Petora - a full-stack inventory management system 
-                            for web and mobile platforms. I've also built enterprise chat desktop applications using React Electron 
-                            with real-time messaging capabilities. When I'm not coding, you'll find me playing competitive football, 
-                            volunteering with children on the autism spectrum, or exploring new technologies to stay ahead in this 
-                            ever-evolving tech landscape.
+                            I'm currently at RootHR, building a production HR app on the App Store and Google Play with
+                            geofenced attendance, shift scheduling, and digital signatures. Before that, at Impetors, I built
+                            Blaze HR Connect, an HR app used by 100+ employees daily with real-time chat, push notifications,
+                            and 50+ REST API integrations, plus Blaze HR Desktop, an Electron chat app for Windows, macOS, and
+                            Linux. I'm keen to build consumer-facing, high-performance entertainment and video-streaming products.
                         </motion.p>
 
                         <motion.div
@@ -161,12 +161,12 @@ function About() {
                                     <div className="code-content">
                                     <pre>{`const developer = {
   name: "Ridu Krishna",
-  role: "Frontend Developer",
+  role: "React Native Developer",
   location: "Kerala, India",
-  specialization: "Cross-Platform Development",
-  skills: ["React Native", "React.js", "Electron", "Firebase"],
-  platforms: ["Mobile", "Web", "Desktop"],
-  motto: "Building seamless experiences across all platforms"
+  currently: "RootHR",
+  skills: ["React Native", "Expo", "TypeScript", "Redux"],
+  platforms: ["Android", "iOS"],
+  openTo: "Relocating to Mumbai"
 };`}</pre>
                                     </div>
                                 </div>
